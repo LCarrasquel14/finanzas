@@ -1,0 +1,6 @@
+{
+  "name": "Finanzas Mensuales",
+  "description": "Sistema de control financiero mensual inteligente, categorizado automáticamente por IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
